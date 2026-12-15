@@ -2,7 +2,7 @@
 from pathlib import Path
 import os,sys,subprocess,argparse,json,time
 root=Path(os.environ.get('SPATIAL_VISION_ROOT',Path.home() / 'spatial-vision'))
-helpers=('tracks','boundary','drift','crops','nest','turns')
+helpers=('tracks','boundary','drift','crops','nest','turns','extents')
 if len(sys.argv)>1 and sys.argv[1] in helpers:
  exe=root/'moge-env'/'Scripts'/'python.exe'
  if not exe.is_file():sys.exit(f'Missing {exe}. Set SPATIAL_VISION_ROOT or run install.ps1.')
