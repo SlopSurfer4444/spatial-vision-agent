@@ -40,6 +40,10 @@ foreach ($item in $specs) {
         if (!(Test-Path -LiteralPath "$venv/pyvenv.cfg")) { throw "Expected a venv at $venv" }
         $pipArgs = @('pip','install','--python',$python,'--no-deps')
         Invoke-VerifiedCommand uv ($pipArgs + @('--index-url','https://download.pytorch.org/whl/cu130','-r',"$requirements/cuda.txt"))
+        if ($item.Folder -eq 'da3') {
+            # PyPI mslk 0.0.0 is a placeholder without the xFormers kernels.
+            Invoke-VerifiedCommand uv ($pipArgs + @('--index-url','https://download.pytorch.org/whl/cu130','mslk==1.3.0+cu130'))
+        }
         Invoke-VerifiedCommand uv ($pipArgs + @('-r',"$requirements/$($item.Folder).txt"))
         Invoke-VerifiedCommand uv ($pipArgs + @($source))
     }
