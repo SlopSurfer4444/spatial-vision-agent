@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.blend*
+*.npz
+*.pt
+*.safetensors
+*.env
+.venv/
+runtime/
+work/
+weights/
+cache/
+.env.*
+*.log

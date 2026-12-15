@@ -1,0 +1,54 @@
+{
+  "dg": {
+    "id": "depth-anything/DA3-GIANT-1.1",
+    "revision": "72ee9f89ce4e50d704e9d55ee9c646ec8dc25a19",
+    "card_license": "cc-by-nc-4.0",
+    "files": {
+      "config.json": {
+        "size": 1880,
+        "sha256": "74626a50d6dee2a11820291a4305c1a34aa5adc4f7260908bbdbc9a939ba8e93"
+      },
+      "model.safetensors": {
+        "size": 5422814644,
+        "sha256": "1e47a08338ca73a6d6a21d37fd060b26b993b672bc6ddf6295fe474df2592001"
+      }
+    }
+  },
+  "dl": {
+    "id": "depth-anything/DA3-LARGE-1.1",
+    "revision": "0e109ae307c5982f319a67cf6f9f99ccdc0ec97c",
+    "card_license": "apache-2.0",
+    "files": {
+      "config.json": {
+        "size": 1213,
+        "sha256": "744dcaf53859490ed92fc6cb98d68d3daf624b8c54533aaf604bdb53f06321f5"
+      },
+      "model.safetensors": {
+        "size": 1643843860,
+        "sha256": "739905c423cf0d6ccaf9e61a8401d82ba1ac32d7f4d3ee6dca8f92b377633f64"
+      }
+    }
+  },
+  "mg": {
+    "id": "microsoft/moge-3-vitg",
+    "revision": "338f3b634fe6f67af2481d74e923542ff994c57d",
+    "card_license": "cc-by-nc-sa-4.0",
+    "files": {
+      "model.pt": {
+        "size": 5003249242,
+        "sha256": "ce7c15417e9105c2ace7b4272e2cc69e36940921211eb7fa05d4d0bb03f0a00c"
+      }
+    }
+  },
+  "ml": {
+    "id": "microsoft/moge-3-vitl",
+    "revision": "cad1078e31a8f138e2d36af43f456832294eb814",
+    "card_license": "cc-by-nc-sa-4.0",
+    "files": {
+      "model.pt": {
+        "size": 1481333394,
+        "sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925"
+      }
+    }
+  }
+}
